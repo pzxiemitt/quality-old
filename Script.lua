@@ -1,4 +1,3 @@
-
 local Lighting = game:GetService("Lighting")
 local Workspace = game:GetService("Workspace")
 
