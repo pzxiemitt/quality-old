@@ -3,11 +3,11 @@ local Workspace = game:GetService("Workspace")
 
 local MAP_PRESETS = {
     ["Bank 2"]            = {L = 45, C = 20, X = 58, Y = 76, Z = 15},
-    ["Biolab"]            = {L = 55, C = 15, X = 58, Y = 76, Z = 60},
+    ["Biolab"]            = {L = 65, C = 45, X = 58, Y = 76, Z = 65},
     ["Factory"]           = {L = 45, C = 100, X = 58, Y = 76, Z = 100},
     ["Hospital 3"]        = {L = 41, C = 0, X = 58, Y = 76, Z = 55},
-    ["Hotel 2"]           = {L = 30, C = 13, X = 58, Y = 75, Z = 33},
-    ["House 2"]           = {L = 14, C = 66, X = 58, Y = 76, Z = 57},
+    ["Hotel 2"]           = {L = 75, C = 35, X = 58, Y = 76, Z = 70},
+    ["House 2"]           = {L = 55, C = 40, X = 58, Y = 76, Z = 55},
     ["Mansion 2"]         = {L = 16, C = 0, X = 58, Y = 76, Z = 50},
     ["Mil Base"]          = {L = 10, C = 30, X = 58, Y = 76, Z = 100},
     ["Office 3"]          = {L = 0, C = 0, X = 58, Y = 76, Z = 73},
